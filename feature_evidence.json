@@ -1,0 +1,23 @@
+{
+  "kind": "feature_evidence_report",
+  "features": [
+    {
+      "featureId": "feature-completely-delete-all-existing-content-in-frontend-src-components-sections-projectssection-tsx-and-rewrite-the-file-from-scratch-the-hardcoded-projects-array-must-contain-exactly-these-5-entries-with-titles-matching-exactly-as-written-case-sensitive-1-nutricalcipro-live-https-nutricalcipro-streamlit-app-github-https-github-com-vasuml07-nutricalcipro-2-neuralnetworkfromscratch-github-only-https-github-com-vasuml07-neuralnetworkfromscratch-no-live-button-3-zeromemory-live-https-zeromemory-mcupmffc8s3jjkkaphyjni-streamlit-app-github-https-github-com-vasuml07-zeromemory-4-fakeprediction-live-https-fakeprediction-a8wpvpp3uifhwxeduehaev-streamlit-app-github-https-github-com-vasuml07-fakeprediction-5-text-to-image-live-https-text-to-image-ksiwqntr2tbn5onze55tox-streamlit-app-github-https-github-com-vasuml07-text-to-image-each-card-renders-the-exact-project-title-a-live-button-only-when-a-live-url-is-specified-and-a-github-button-no-descriptions-no-tech-stack-badges-no-summaries-no-extra-metadata-of-any-kind",
+      "featureTitle": "Completely delete all existing content in `frontend/src/components/sections/ProjectsSection.tsx` and rewrite the file from scratch. The hardcoded projects array must contain exactly these 5 entries with titles matching exactly as written (case-sensitive): (1) NutriCalciPro — Live: https://nutricalcipro.streamlit.app/ | GitHub: https://github.com/VasuML07/NutriCalciPro; (2) NeuralNetworkFromScratch — GitHub only: https://github.com/VasuML07/NeuralNetworkfromscratch (no Live button); (3) ZeroMemory — Live: https://zeromemory-mcupmffc8s3jjkkaphyjni.streamlit.app/ | GitHub: https://github.com/VasuML07/ZeroMemory; (4) FakePrediction — Live: https://fakeprediction-a8wpvpp3uifhwxeduehaev.streamlit.app/ | GitHub: https://github.com/VasuML07/fakeprediction; (5) Text-to-Image — Live: https://text-to-image-ksiwqntr2tbn5onze55tox.streamlit.app/ | GitHub: https://github.com/VasuML07/text-to-image. Each card renders: the exact project title, a 'Live' button (only when a live URL is specified), and a 'GitHub' button. No descriptions, no tech stack badges, no summaries, no extra metadata of any kind.",
+      "files": [
+        "frontend/src/components/sections/ProjectsSection.tsx"
+      ],
+      "components": [
+        "core-infrastructure@1.0.2",
+        "shadcn-ui@1.0.0",
+        "build-template-react@1.0.0",
+        "initial-app@1.0.0",
+        "github-export-icp-cli@1.0.0"
+      ],
+      "testIds": [
+        "REQ-21"
+      ],
+      "confidence": "high"
+    }
+  ]
+}

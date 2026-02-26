@@ -1,0 +1,29 @@
+{
+  "kind": "implementation_plan",
+  "version": "1.0",
+  "title": "Force Rebuild Projects Section — Exact 5 Projects, No Metadata",
+  "requirements": [
+    {
+      "id": "REQ-21",
+      "summary": "Completely rewrite ProjectsSection.tsx from scratch to display exactly 5 hardcoded projects with exact titles, Live and GitHub buttons only, no descriptions or metadata",
+      "acceptanceCriteria": [
+        "ProjectsSection.tsx contains no project data other than the 5 listed projects.",
+        "Project titles render exactly as: NutriCalciPro, NeuralNetworkFromScratch, ZeroMemory, FakePrediction, Text-to-Image.",
+        "NutriCalciPro card has both a Live button (https://nutricalcipro.streamlit.app/) and a GitHub button (https://github.com/VasuML07/NutriCalciPro).",
+        "NeuralNetworkFromScratch card has only a GitHub button (https://github.com/VasuML07/NeuralNetworkfromscratch) and no Live button.",
+        "ZeroMemory card has both a Live button (https://zeromemory-mcupmffc8s3jjkkaphyjni.streamlit.app/) and a GitHub button (https://github.com/VasuML07/ZeroMemory).",
+        "FakePrediction card has both a Live button (https://fakeprediction-a8wpvpp3uifhwxeduehaev.streamlit.app/) and a GitHub button (https://github.com/VasuML07/fakeprediction).",
+        "Text-to-Image card has both a Live button (https://text-to-image-ksiwqntr2tbn5onze55tox.streamlit.app/) and a GitHub button (https://github.com/VasuML07/text-to-image).",
+        "No project card contains a description, tech stack badge, summary text, or any metadata beyond the title and buttons.",
+        "Exactly 5 project cards are rendered — no more, no less."
+      ],
+      "file_operations": [
+        {
+          "path": "frontend/src/components/sections/ProjectsSection.tsx",
+          "operation": "modify",
+          "description": "Delete all existing content and rewrite the file from scratch. Create a hardcoded array of exactly 5 projects with the following case-sensitive titles and URLs: (1) NutriCalciPro with Live URL https://nutricalcipro.streamlit.app/ and GitHub URL https://github.com/VasuML07/NutriCalciPro; (2) NeuralNetworkFromScratch with GitHub URL https://github.com/VasuML07/NeuralNetworkfromscratch and no Live URL; (3) ZeroMemory with Live URL https://zeromemory-mcupmffc8s3jjkkaphyjni.streamlit.app/ and GitHub URL https://github.com/VasuML07/ZeroMemory; (4) FakePrediction with Live URL https://fakeprediction-a8wpvpp3uifhwxeduehaev.streamlit.app/ and GitHub URL https://github.com/VasuML07/fakeprediction; (5) Text-to-Image with Live URL https://text-to-image-ksiwqntr2tbn5onze55tox.streamlit.app/ and GitHub URL https://github.com/VasuML07/text-to-image. Render each project as a card with the exact title and two buttons: a 'Live' button (only when a Live URL is present) and a 'GitHub' button. Do not include descriptions, tech stack badges, summaries, or any other metadata. Ensure no backend data fetching or fallback logic is used; the array must be statically hardcoded. The section should use existing styling conventions (glassmorphism cards, animations) but display only the 5 specified projects with their exact titles and buttons."
+        }
+      ]
+    }
+  ]
+}

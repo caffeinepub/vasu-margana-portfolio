@@ -1,0 +1,55 @@
+{
+  "kind": "build_request",
+  "title": "Force Rebuild Projects Section — Exact 5 Projects, No Metadata",
+  "projectName": "Vasu Margana Portfolio",
+  "priority": "high",
+  "requirements": [
+    {
+      "id": "REQ-21",
+      "text": "Completely delete all existing content in `frontend/src/components/sections/ProjectsSection.tsx` and rewrite the file from scratch. The hardcoded projects array must contain exactly these 5 entries with titles matching exactly as written (case-sensitive): (1) NutriCalciPro — Live: https://nutricalcipro.streamlit.app/ | GitHub: https://github.com/VasuML07/NutriCalciPro; (2) NeuralNetworkFromScratch — GitHub only: https://github.com/VasuML07/NeuralNetworkfromscratch (no Live button); (3) ZeroMemory — Live: https://zeromemory-mcupmffc8s3jjkkaphyjni.streamlit.app/ | GitHub: https://github.com/VasuML07/ZeroMemory; (4) FakePrediction — Live: https://fakeprediction-a8wpvpp3uifhwxeduehaev.streamlit.app/ | GitHub: https://github.com/VasuML07/fakeprediction; (5) Text-to-Image — Live: https://text-to-image-ksiwqntr2tbn5onze55tox.streamlit.app/ | GitHub: https://github.com/VasuML07/text-to-image. Each card renders: the exact project title, a 'Live' button (only when a live URL is specified), and a 'GitHub' button. No descriptions, no tech stack badges, no summaries, no extra metadata of any kind.",
+      "target": "frontend",
+      "source": {
+        "messageIds": [
+          "msg-4"
+        ],
+        "quotes": [
+          "Completely delete the existing Projects section component and regenerate it from scratch using ONLY the data below.",
+          "Do NOT add descriptions.",
+          "Do NOT add tech stacks.",
+          "Do NOT generate summaries.",
+          "Titles must match exactly (case-sensitive).",
+          "Only include buttons specified."
+        ]
+      },
+      "acceptanceCriteria": [
+        "ProjectsSection.tsx contains no project data other than the 5 listed projects.",
+        "Project titles render exactly as: NutriCalciPro, NeuralNetworkFromScratch, ZeroMemory, FakePrediction, Text-to-Image.",
+        "NutriCalciPro card has both a Live button (https://nutricalcipro.streamlit.app/) and a GitHub button (https://github.com/VasuML07/NutriCalciPro).",
+        "NeuralNetworkFromScratch card has only a GitHub button (https://github.com/VasuML07/NeuralNetworkfromscratch) and no Live button.",
+        "ZeroMemory card has both a Live button (https://zeromemory-mcupmffc8s3jjkkaphyjni.streamlit.app/) and a GitHub button (https://github.com/VasuML07/ZeroMemory).",
+        "FakePrediction card has both a Live button (https://fakeprediction-a8wpvpp3uifhwxeduehaev.streamlit.app/) and a GitHub button (https://github.com/VasuML07/fakeprediction).",
+        "Text-to-Image card has both a Live button (https://text-to-image-ksiwqntr2tbn5onze55tox.streamlit.app/) and a GitHub button (https://github.com/VasuML07/text-to-image).",
+        "No project card contains a description, tech stack badge, summary text, or any metadata beyond the title and buttons.",
+        "Exactly 5 project cards are rendered — no more, no less."
+      ]
+    }
+  ],
+  "constraints": [
+    "Project titles must be case-sensitive exact matches: NutriCalciPro, NeuralNetworkFromScratch, ZeroMemory, FakePrediction, Text-to-Image.",
+    "NeuralNetworkFromScratch must not have a Live button under any circumstance.",
+    "No descriptions, summaries, tech stacks, or any extra metadata may appear on any project card.",
+    "Do not modify any other section component or file outside of ProjectsSection.tsx.",
+    "All button URLs must exactly match those specified — do not alter, shorten, or infer any URL."
+  ],
+  "nonGoals": [
+    "Adding project descriptions or auto-generated summaries.",
+    "Adding tech stack badges or category labels.",
+    "Modifying the Skills, About, Hero, Experience, Contact, or Navigation sections.",
+    "Changing the visual theme or card styling.",
+    "Modifying backend/main.mo."
+  ],
+  "imageRequirements": {
+    "required": [],
+    "edits": []
+  }
+}

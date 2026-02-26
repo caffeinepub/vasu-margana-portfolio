@@ -1,0 +1,256 @@
+{
+  "schemaVersion": "1.0.0",
+  "projectStateVersion": 15,
+  "summary": "Personal portfolio website for Vasu Margana (vasumargana2028@gmail.com), styled and functioning like divine-enthusiasm-788851.framer.app. Built as a modern animated React portfolio. Updated content: B.Tech (2024–2028) CSE/AI&ML at VIT-AP University, located in Vijayawada India, experience as ML Practitioner since Dec 2024, specific skills (Python, Java, TensorFlow, PyTorch, Scikit-Learn, NumPy, Pandas, Seaborn, Streamlit, Git), and 5 specific projects with live/GitHub links and 1-sentence descriptions.",
+  "architectural_notes": [
+    "Built as a React app with modern animations mimicking framer.app reference site",
+    "Content sourced from LinkedIn (linkedin.com/in/vasu-margana-49265031b/) and GitHub (github.com/VasuML07)",
+    "Project data includes 5 specific repos from VasuML07 with live Streamlit URLs and GitHub links; NeuralNetworkFromScratch has no live link"
+  ],
+  "known_issues": [
+    "Live scraping of LinkedIn and GitHub URLs is not possible at build time; data will be manually referenced or statically embedded"
+  ],
+  "isFixRequest": true,
+  "existing_features": [
+    {
+      "id": "feature-build-a-multi-section-single-page-portfolio-website-for-vasu-margana-with-the-following-sections-hero-landing-about-skills-experience-projects-and-contact-the-site-must-be-fully-responsive-and-work-on-mobile-tablet-and-desktop",
+      "title": "Build a multi-section single-page portfolio website for Vasu Margana with the following sections: Hero/Landing, About, Skills, Experience, Projects, and Contact. The site must be fully responsive and work on mobile, tablet, and desktop.",
+      "reqIds": [
+        "REQ-1"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-populate-the-portfolio-with-statically-embedded-content-based-on-vasu-margana-s-publicly-known-profile-include-full-name-vasu-margana-email-vasumargana2028-gmail-com-linkedin-url-https-www-linkedin-com-in-vasu-margana-49265031b-github-url-https-github-com-vasuml07-in-the-experience-section-include-relevant-roles-and-education-derived-from-the-linkedin-profile-context-in-the-projects-section-feature-notable-repositories-from-vasuml07-on-github-including-project-names-descriptions-and-tech-stacks-focus-on-ml-ai-projects-based-on-the-username-context-in-the-skills-section-list-relevant-technical-skills-python-machine-learning-data-science-etc",
+      "title": "Populate the portfolio with statically embedded content based on Vasu Margana's publicly known profile. Include: full name 'Vasu Margana', email 'vasumargana2028@gmail.com', LinkedIn URL 'https://www.linkedin.com/in/vasu-margana-49265031b/', GitHub URL 'https://github.com/VasuML07'. In the Experience section, include relevant roles and education derived from the LinkedIn profile context. In the Projects section, feature notable repositories from VasuML07 on GitHub, including project names, descriptions, and tech stacks (focus on ML/AI projects based on the username context). In the Skills section, list relevant technical skills (Python, Machine Learning, Data Science, etc.).",
+      "reqIds": [
+        "REQ-2"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-replicate-the-visual-style-and-interaction-patterns-of-https-divine-enthusiasm-788851-framer-app-the-design-should-feature-a-dark-themed-background-deep-charcoal-or-near-black-high-contrast-typography-with-a-bold-hero-headline-smooth-scroll-triggered-entrance-animations-for-each-section-hover-effects-on-cards-and-buttons-a-sticky-navigation-bar-and-a-clean-card-based-layout-for-projects-use-a-modern-sans-serif-font-pairing-maintain-consistent-spacing-and-visual-rhythm-throughout",
+      "title": "Replicate the visual style and interaction patterns of https://divine-enthusiasm-788851.framer.app/. The design should feature: a dark-themed background (deep charcoal or near-black), high-contrast typography with a bold hero headline, smooth scroll-triggered entrance animations for each section, hover effects on cards and buttons, a sticky navigation bar, and a clean card-based layout for projects. Use a modern sans-serif font pairing. Maintain consistent spacing and visual rhythm throughout.",
+      "reqIds": [
+        "REQ-3"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-implement-a-backend-motoko-actor-to-store-and-expose-portfolio-data-personal-info-skills-projects-experience-entries-expose-query-methods-to-retrieve-all-sections-the-frontend-should-fetch-data-from-this-actor-on-load",
+      "title": "Implement a backend Motoko actor to store and expose portfolio data (personal info, skills, projects, experience entries). Expose query methods to retrieve all sections. The frontend should fetch data from this actor on load.",
+      "reqIds": [
+        "REQ-4"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-apply-a-dark-cinematic-visual-theme-with-the-following-specifics-primary-background-color-near-0d0d0d-or-111111-accent-color-using-a-vibrant-electric-teal-or-amber-not-blue-or-purple-gradient-text-effects-on-the-hero-headline-glassy-card-components-with-subtle-border-highlights-and-micro-interaction-animations-on-interactive-elements-typography-should-use-a-geometric-or-humanist-sans-serif-e-g-inter-or-sora-for-body-and-a-heavier-display-font-for-headings",
+      "title": "Apply a dark, cinematic visual theme with the following specifics: primary background color near #0d0d0d or #111111, accent color using a vibrant electric teal or amber (not blue or purple), gradient text effects on the hero headline, glassy card components with subtle border highlights, and micro-interaction animations on interactive elements. Typography should use a geometric or humanist sans-serif (e.g., Inter or Sora) for body and a heavier display font for headings.",
+      "reqIds": [
+        "REQ-5"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-generate-a-professional-hero-background-image-and-a-personal-avatar-logo-asset-for-use-in-the-portfolio-the-hero-background-should-be-an-abstract-dark-tech-digital-art-scene-the-avatar-should-be-a-stylized-geometric-monogram-of-the-letters-vm",
+      "title": "Generate a professional hero background image and a personal avatar/logo asset for use in the portfolio. The hero background should be an abstract dark tech/digital art scene. The avatar should be a stylized geometric monogram of the letters 'VM'.",
+      "reqIds": [
+        "REQ-6"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-update-the-hero-section-center-the-name-vasu-margana-in-the-middle-of-the-hero-area-add-subtitle-b-tech-2024-2028-cse-ai-ml-vit-ap-university-add-location-vijayawada-india-and-remove-the-vm-bookmark-element-entirely",
+      "title": "Update the Hero section: center the name 'Vasu Margana' in the middle of the hero area, add subtitle 'B.Tech (2024–2028) | CSE (AI & ML) | VIT-AP University', add location 'Vijayawada, India', and remove the VM bookmark element entirely.",
+      "reqIds": [
+        "REQ-7"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-replace-the-entire-experience-section-with-a-single-entry-machine-learning-practitioner-since-december-2024-remove-all-other-experience-or-education-timeline-entries",
+      "title": "Replace the entire Experience section with a single entry: 'Machine Learning Practitioner — Since December 2024'. Remove all other experience or education timeline entries.",
+      "reqIds": [
+        "REQ-8"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-replace-the-entire-skills-section-with-a-2-column-card-grid-layout-matching-the-uploaded-tech-stack-images-each-card-displays-the-skill-name-in-bold-and-its-category-label-below-it-in-muted-text-include-exactly-these-skills-and-categories-python-languages-java-languages-tensorflow-ml-ai-pytorch-ml-ai-scikit-learn-ml-ai-numpy-data-pandas-data-seaborn-data-streamlit-deployment-git-tools-no-other-skills-should-appear",
+      "title": "Replace the entire Skills section with a 2-column card grid layout matching the uploaded Tech Stack images. Each card displays the skill name in bold and its category label below it in muted text. Include exactly these skills and categories: Python (Languages), Java (Languages), TensorFlow (ML/AI), PyTorch (ML/AI), Scikit-Learn (ML/AI), NumPy (Data), Pandas (Data), Seaborn (Data), Streamlit (Deployment), Git (Tools). No other skills should appear.",
+      "reqIds": [
+        "REQ-9"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-replace-the-projects-section-with-the-following-5-projects-each-project-card-shows-the-project-title-a-1-sentence-description-a-live-button-only-when-a-live-url-is-provided-and-a-github-button-no-tech-stack-badges-or-other-metadata-projects-1-nutricalcipro-live-https-nutricalcipro-streamlit-app-github-https-github-com-vasuml07-nutricalcipro-2-neuralnetworkfromscratch-github-only-https-github-com-vasuml07-neuralnetworkfromscratch-3-zeromemory-live-https-zeromemory-mcupmffc8s3jjkkaphyjni-streamlit-app-github-https-github-com-vasuml07-zeromemory-4-fakeprediction-live-https-fakeprediction-a8wpvpp3uifhwxeduehaev-streamlit-app-github-https-github-com-vasuml07-fakeprediction-5-text-to-image-live-https-text-to-image-ksiwqntr2tbn5onze55tox-streamlit-app-github-https-github-com-vasuml07-text-to-image-write-a-concise-1-sentence-description-for-each-project-based-on-its-name-and-context",
+      "title": "Replace the Projects section with the following 5 projects. Each project card shows: the project title, a 1-sentence description, a 'Live' button (only when a live URL is provided), and a 'GitHub' button. No tech stack badges or other metadata. Projects: (1) NutriCalciPro — Live: https://nutricalcipro.streamlit.app/ | GitHub: https://github.com/VasuML07/NutriCalciPro; (2) NeuralNetworkFromScratch — GitHub only: https://github.com/VasuML07/NeuralNetworkfromscratch; (3) ZeroMemory — Live: https://zeromemory-mcupmffc8s3jjkkaphyjni.streamlit.app/ | GitHub: https://github.com/VasuML07/ZeroMemory; (4) FakePrediction — Live: https://fakeprediction-a8wpvpp3uifhwxeduehaev.streamlit.app/ | GitHub: https://github.com/VasuML07/fakeprediction; (5) Text-to-Image — Live: https://text-to-image-ksiwqntr2tbn5onze55tox.streamlit.app/ | GitHub: https://github.com/VasuML07/text-to-image. Write a concise 1-sentence description for each project based on its name and context.",
+      "reqIds": [
+        "REQ-10"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-in-the-about-section-frontend-src-components-sections-aboutsection-tsx-remove-the-entire-left-side-visual-card-block-that-contains-the-large-vm-graphic-logo-the-name-vasu-margana-and-the-location-text-delete-the-full-container-div-holding-this-visual-block-so-no-empty-space-or-ghost-column-remains",
+      "title": "In the About section (frontend/src/components/sections/AboutSection.tsx), remove the entire left-side visual card/block that contains the large 'VM' graphic/logo, the name 'Vasu Margana', and the location text. Delete the full container/div holding this visual block so no empty space or ghost column remains.",
+      "reqIds": [
+        "REQ-14"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-after-removing-the-left-visual-block-in-the-about-section-convert-the-layout-from-two-column-to-single-column-expand-the-right-side-content-container-to-use-the-full-available-width-remove-any-grid-column-definitions-padding-or-margin-rules-that-were-introduced-solely-to-support-the-two-column-layout-ensure-the-remaining-text-content-is-centered-or-properly-aligned-so-the-section-looks-balanced-and-evenly-spaced",
+      "title": "After removing the left visual block in the About section, convert the layout from two-column to single-column. Expand the right-side content container to use the full available width. Remove any grid column definitions, padding, or margin rules that were introduced solely to support the two-column layout. Ensure the remaining text content is centered or properly aligned so the section looks balanced and evenly spaced.",
+      "reqIds": [
+        "REQ-15"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-in-frontend-src-components-sections-projectssection-tsx-replace-all-current-hardcoded-project-entries-with-exactly-these-5-projects-1-nutricalcipro-live-https-nutricalcipro-streamlit-app-github-https-github-com-vasuml07-nutricalcipro-2-neuralnetworkfromscratch-github-only-https-github-com-vasuml07-neuralnetworkfromscratch-3-zeromemory-live-https-zeromemory-mcupmffc8s3jjkkaphyjni-streamlit-app-github-https-github-com-vasuml07-zeromemory-4-fakeprediction-live-https-fakeprediction-a8wpvpp3uifhwxeduehaev-streamlit-app-github-https-github-com-vasuml07-fakeprediction-5-text-to-image-live-https-text-to-image-ksiwqntr2tbn5onze55tox-streamlit-app-github-https-github-com-vasuml07-text-to-image-each-project-card-must-display-the-project-title-a-live-button-linking-to-the-live-url-only-when-a-live-url-exists-and-a-github-button-linking-to-the-github-url-no-tech-stack-badges-descriptions-or-other-metadata-should-appear-on-the-cards",
+      "title": "In `frontend/src/components/sections/ProjectsSection.tsx`, replace all current hardcoded project entries with exactly these 5 projects: (1) NutriCalciPro — Live: https://nutricalcipro.streamlit.app/ | GitHub: https://github.com/VasuML07/NutriCalciPro; (2) NeuralNetworkFromScratch — GitHub only: https://github.com/VasuML07/NeuralNetworkfromscratch; (3) ZeroMemory — Live: https://zeromemory-mcupmffc8s3jjkkaphyjni.streamlit.app/ | GitHub: https://github.com/VasuML07/ZeroMemory; (4) FakePrediction — Live: https://fakeprediction-a8wpvpp3uifhwxeduehaev.streamlit.app/ | GitHub: https://github.com/VasuML07/fakeprediction; (5) Text-to-Image — Live: https://text-to-image-ksiwqntr2tbn5onze55tox.streamlit.app/ | GitHub: https://github.com/VasuML07/text-to-image. Each project card must display: the project title, a 'Live' button linking to the live URL (only when a live URL exists), and a 'GitHub' button linking to the GitHub URL. No tech stack badges, descriptions, or other metadata should appear on the cards.",
+      "reqIds": [
+        "REQ-16"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-in-frontend-src-components-sections-contactsection-tsx-replace-all-existing-contact-detail-values-with-email-vasumargana2028-gmail-com-location-vijayawada-ap-remove-any-old-email-address-and-old-location-string-do-not-reformat-or-auto-expand-these-values-do-not-modify-any-other-contact-links-linkedin-github-or-the-section-s-visual-design",
+      "title": "In `frontend/src/components/sections/ContactSection.tsx`, replace all existing contact detail values with: email = 'vasumargana2028@gmail.com', location = 'Vijayawada, AP'. Remove any old email address and old location string. Do not reformat or auto-expand these values. Do not modify any other contact links (LinkedIn, GitHub) or the section's visual design.",
+      "reqIds": [
+        "REQ-20"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-completely-delete-all-existing-content-in-frontend-src-components-sections-projectssection-tsx-and-rewrite-the-file-from-scratch-the-hardcoded-projects-array-must-contain-exactly-these-5-entries-with-titles-matching-exactly-as-written-case-sensitive-1-nutricalcipro-live-https-nutricalcipro-streamlit-app-github-https-github-com-vasuml07-nutricalcipro-2-neuralnetworkfromscratch-github-only-https-github-com-vasuml07-neuralnetworkfromscratch-no-live-button-3-zeromemory-live-https-zeromemory-mcupmffc8s3jjkkaphyjni-streamlit-app-github-https-github-com-vasuml07-zeromemory-4-fakeprediction-live-https-fakeprediction-a8wpvpp3uifhwxeduehaev-streamlit-app-github-https-github-com-vasuml07-fakeprediction-5-text-to-image-live-https-text-to-image-ksiwqntr2tbn5onze55tox-streamlit-app-github-https-github-com-vasuml07-text-to-image-each-card-renders-the-exact-project-title-a-live-button-only-when-a-live-url-is-specified-and-a-github-button-no-descriptions-no-tech-stack-badges-no-summaries-no-extra-metadata-of-any-kind",
+      "title": "Completely delete all existing content in `frontend/src/components/sections/ProjectsSection.tsx` and rewrite the file from scratch. The hardcoded projects array must contain exactly these 5 entries with titles matching exactly as written (case-sensitive): (1) NutriCalciPro — Live: https://nutricalcipro.streamlit.app/ | GitHub: https://github.com/VasuML07/NutriCalciPro; (2) NeuralNetworkFromScratch — GitHub only: https://github.com/VasuML07/NeuralNetworkfromscratch (no Live button); (3) ZeroMemory — Live: https://zeromemory-mcupmffc8s3jjkkaphyjni.streamlit.app/ | GitHub: https://github.com/VasuML07/ZeroMemory; (4) FakePrediction — Live: https://fakeprediction-a8wpvpp3uifhwxeduehaev.streamlit.app/ | GitHub: https://github.com/VasuML07/fakeprediction; (5) Text-to-Image — Live: https://text-to-image-ksiwqntr2tbn5onze55tox.streamlit.app/ | GitHub: https://github.com/VasuML07/text-to-image. Each card renders: the exact project title, a 'Live' button (only when a live URL is specified), and a 'GitHub' button. No descriptions, no tech stack badges, no summaries, no extra metadata of any kind.",
+      "reqIds": [
+        "REQ-21"
+      ],
+      "version": 1
+    }
+  ],
+  "new_feature_requests": [
+    {
+      "id": "AR-1",
+      "summary": "Scrape and integrate LinkedIn profile data (experience, skills, education) for Vasu Margana",
+      "reqIds": [],
+      "status": "pending"
+    },
+    {
+      "id": "AR-2",
+      "summary": "Scrape and integrate GitHub profile data (projects, repos, contributions) for VasuML07",
+      "reqIds": [],
+      "status": "pending"
+    },
+    {
+      "id": "AR-3",
+      "summary": "Replicate look and feel of divine-enthusiasm-788851.framer.app including animations and layout",
+      "reqIds": [],
+      "status": "pending"
+    },
+    {
+      "id": "AR-4",
+      "summary": "Include contact section with email vasumargana2028@gmail.com",
+      "reqIds": [],
+      "status": "pending"
+    },
+    {
+      "id": "AR-5",
+      "summary": "Update hero: center name, add B.Tech (2024-2028) CSE/AI&ML VIT-AP subtitle, Vijayawada India location, remove VM bookmark",
+      "reqIds": [],
+      "status": "pending"
+    },
+    {
+      "id": "AR-6",
+      "summary": "Replace skills section with exact categories: Languages (Python, Java), ML/AI (TensorFlow, PyTorch, Scikit-Learn), Data (NumPy, Pandas, Seaborn), Deployment (Streamlit), Tools (Git)",
+      "reqIds": [],
+      "status": "pending"
+    },
+    {
+      "id": "AR-7",
+      "summary": "Replace experience with single entry: Machine Learning Practitioner since December 2024",
+      "reqIds": [],
+      "status": "pending"
+    },
+    {
+      "id": "AR-8",
+      "summary": "Replace projects with 5 specific projects (NutriCalciPro, NeuralNetworkFromScratch, ZeroMemory, FakePrediction, Text-to-Image) each with title, 1-sentence description, Live button (where available), and GitHub button",
+      "reqIds": [],
+      "status": "pending"
+    },
+    {
+      "id": "AR-13",
+      "summary": "Update the backend Motoko actor to reflect the updated portfolio data: replace skills with the 10 specified skills and their categories, replace experience entries with the single 'Machine Learning Practitioner — Since December 2024' entry, and replace projects with the 5 specified projects (titles, descriptions, live URLs where applicable, and GitHub URLs).",
+      "reqIds": [
+        "REQ-11"
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "AR-14",
+      "summary": "Delete the entire existing Skills/Tech Stack section content and recreate it from scratch in `frontend/src/components/sections/SkillsSection.tsx`. The section must contain exactly 10 skill cards grouped into 5 categories: Languages (Python, Java), ML/AI (TensorFlow, PyTorch, Scikit-Learn), Data (NumPy, Pandas, Seaborn), Deployment (Streamlit), Tools (Git). No additional skills or auto-generated technologies may appear. Each card must display the skill name in bold and its category label below in muted text. The 2-column card grid layout, existing card styling (glass cards with subtle border highlights), dark theme, and responsive behavior must all be preserved. No other section of the portfolio may be modified.",
+      "reqIds": [
+        "REQ-12"
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "AR-15",
+      "summary": "Update the backend Motoko actor in `backend/main.mo` to ensure the skills data matches exactly the 10 specified skills: Python (Languages), Java (Languages), TensorFlow (ML/AI), PyTorch (ML/AI), Scikit-Learn (ML/AI), NumPy (Data), Pandas (Data), Seaborn (Data), Streamlit (Deployment), Git (Tools). Remove any previously stored skill entries that are not in this list.",
+      "reqIds": [
+        "REQ-13"
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "AR-16",
+      "summary": "Remove the left-side VM logo/visual block (large VM graphic, name, location card), expand right-side content to full width, convert two-column layout to single-column with proper alignment and no empty space.",
+      "reqIds": [],
+      "status": "pending"
+    },
+    {
+      "id": "AR-18",
+      "summary": "In `backend/main.mo`, update the hardcoded projects array to match the same 5 projects: NutriCalciPro (live: https://nutricalcipro.streamlit.app/, github: https://github.com/VasuML07/NutriCalciPro), NeuralNetworkFromScratch (github: https://github.com/VasuML07/NeuralNetworkfromscratch, no live URL), ZeroMemory (live: https://zeromemory-mcupmffc8s3jjkkaphyjni.streamlit.app/, github: https://github.com/VasuML07/ZeroMemory), FakePrediction (live: https://fakeprediction-a8wpvpp3uifhwxeduehaev.streamlit.app/, github: https://github.com/VasuML07/fakeprediction), Text-to-Image (live: https://text-to-image-ksiwqntr2tbn5onze55tox.streamlit.app/, github: https://github.com/VasuML07/text-to-image). Remove all previously stored project entries that are not in this list.",
+      "reqIds": [
+        "REQ-17"
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "AR-19",
+      "summary": "Update contact section: set email to vasumargana2028@gmail.com and location to Vijayawada, AP. Remove all old contact details.",
+      "reqIds": [],
+      "status": "pending"
+    },
+    {
+      "id": "AR-20",
+      "summary": "In `frontend/src/components/sections/ProjectsSection.tsx`, delete all existing hardcoded project data and rebuild the projects array with exactly these 5 entries — no descriptions, no tech badges, no extra metadata: (1) NutriCalciPro — Live: https://nutricalcipro.streamlit.app/ | GitHub: https://github.com/VasuML07/NutriCalciPro; (2) NeuralNetworkFromScratch — GitHub only: https://github.com/VasuML07/NeuralNetworkfromscratch (no live button); (3) ZeroMemory — Live: https://zeromemory-mcupmffc8s3jjkkaphyjni.streamlit.app/ | GitHub: https://github.com/VasuML07/ZeroMemory; (4) FakePrediction — Live: https://fakeprediction-a8wpvpp3uifhwxeduehaev.streamlit.app/ | GitHub: https://github.com/VasuML07/fakeprediction; (5) Text-to-Image — Live: https://text-to-image-ksiwqntr2tbn5onze55tox.streamlit.app/ | GitHub: https://github.com/VasuML07/text-to-image. Each card must render: the exact project title as written above, a 'Live' button (only when a live URL exists), and a 'GitHub' button. Project names must not be reworded.",
+      "reqIds": [
+        "REQ-18"
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "AR-21",
+      "summary": "In `backend/main.mo`, update the hardcoded projects array to contain exactly the same 5 projects with their titles and URLs as specified in REQ-18. Remove all previously stored project entries not in this list. Project descriptions stored in the backend should be empty strings.",
+      "reqIds": [
+        "REQ-19"
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "AR-22",
+      "summary": "FORCE REBUILD: Completely delete and regenerate ProjectsSection from scratch with exactly 5 projects (NutriCalciPro, NeuralNetworkFromScratch, ZeroMemory, FakePrediction, Text-to-Image), exact titles, exact button assignments (no Live for NeuralNetworkFromScratch), no descriptions, no tech stacks, no metadata.",
+      "reqIds": [],
+      "status": "pending"
+    }
+  ],
+  "gameProjectType": "none",
+  "projectName": "Vasu Margana Portfolio",
+  "clarification_mode": "instant",
+  "clarification_rounds": 0
+}
